@@ -1,0 +1,573 @@
+/* ===== NAVIGATION ===== */
+
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Slab:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nixie+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+     /* overflow-x: hidden;  */
+}
+.navigation {
+    padding: 15px 30px; /* top-bottom and left-right spacing */
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav {
+    display: flex; /* puts logo, links, and button in a row */
+    align-items: center; /* vertically centers everything */
+    
+}
+
+/* logo stays on the left naturally */
+.nav img {
+    width: 120px; /* adjust size as needed */
+    height: auto;
+}
+
+/* wrapper that holds ul + button together in the center */
+.nav-center {
+    display: flex; /* puts ul and button side by side */
+    align-items: center; /* vertically centers them */
+    gap: 20px; /* space between ul and button */
+    margin: 0 auto; /* pushes this group to the center of the nav */
+}
+
+/* the ul list */
+.li {
+    display: flex; /* puts all li items in a row */
+    list-style: none; /* removes bullet points */
+    gap: 20px; /* space between each link */
+    margin: 0;
+    padding: 0;
+}
+
+/* the links inside li */
+.li a {
+    text-decoration: none; /* removes underline */
+    color: black;
+ font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+}
+
+/* hover effect on links */
+.li a:hover {
+    color: blue; /* change to any color you like */
+}
+
+/* ===== BUTTON ===== */
+
+.btn {
+    margin-left: 10px;
+    padding: 10px 27px; 
+    background-color:rgb(8, 145, 178);
+    color: white;
+    border: none; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    font-size: 15px;
+}
+
+
+.btn:hover {
+    background-color: rgb(255, 255, 255); 
+    color: rgb(8, 145, 178);
+}
+
+.backg{
+  background: rgba(19, 24, 68, 0.7) url(1.jpg);
+    width: 99vw;
+    height: 75vh; /* subtracts navbar height so no overflow */
+     padding-left: 0px; 
+    margin-right: 5px; 
+    object-fit: cover;
+    background-size: cover;
+    background-position: right bottom; /* shows right and bottom of image */
+    background-repeat: no-repeat;
+    position: relative;
+  background-blend-mode: darken;
+}
+.backg h1{
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+    font-size: 48px;
+    padding: 180px;
+    text-align: center;
+    padding-bottom: 0;
+    /* margin: 40px; */
+ font-family: "Montserrat", sans-serif;
+ color: white;
+ /* background-color: rgba(121, 121, 241, 0.267); */
+}
+
+.backg p{
+    color: white;
+    font-weight: 400;
+    padding-top: 20px;
+    line-height: 1.3;
+     font-family: "Montserrat", sans-serif;
+      display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 20px;
+    margin-left: 330px;
+    margin-right: 330px;
+    /* text-indent: -25%; */
+}
+.button{
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+padding-top: 40px;
+}
+.button :first-child{
+    /* margin-left: 10px; */
+    padding: 10px 28px; 
+    /* position: relative; */
+    background-color:rgb(8, 145, 178);
+    color: white;
+    border: none; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    font-size: 15px;
+}
+.button :nth-child(2){
+  /* margin-left: 10px; */
+  color: rgb(8, 145, 178);
+    padding: 10px 28px; 
+     border-radius: 8px; 
+    cursor: pointer; 
+    font-size: 15px;
+    border: none;
+}
+.button :nth-child(2):hover{
+    background-color: rgb(8, 145, 178);
+    color: white;
+}
+.button :first-child:hover{
+    background-color: rgb(9, 135, 167);
+}
+.about{
+    display: flex;
+}
+.about img{
+display: flex;
+justify-content: left;
+padding: 90px;
+padding-right: 0;
+padding-left: 260px;
+height: 696px;
+}
+.about h2{
+    display: flex;
+    /* justify-content: center; */
+    font-size: 36px;
+    padding-left: 60px;
+     font-family: "Montserrat", sans-serif;
+    padding-top: 190px;
+    color: #333;
+    font-weight: 600;
+}
+.lineabout{
+    width: 60px;
+    height: 5px;
+    margin-top: 23px;
+    color: aquamarine;
+    /* margin: 340px auto; */
+    border: 1px solid wheat;
+    margin-left: 60px;
+    background-color: #0891b2;
+} 
+.p{
+   font-size: 14px;
+   font-weight: 400;
+   width: 500px;
+   margin-left: 60px;
+        font-family: "Montserrat", sans-serif;
+        line-height: 20px;
+        margin-top: 45px;
+    color:rgb(112, 112, 112)
+;
+        opacity: 0.8;
+   /* text-align: left; */
+}
+.skills{
+    margin-left: 40px;
+    width: 500px;
+    padding: 13px;
+    padding-bottom: 0;
+    /* height: 30px; */
+}
+.skill{
+    margin-bottom: 20px;
+}
+.skill-info{
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+.skill-name{
+    color: #333;
+    font-size: 15px;
+   margin: 10px;
+   margin-left: 0;
+    font-weight: 500;
+ font-family: "Montserrat", sans-serif;
+
+}
+.skill-percent{
+    color: #333;
+    font-size: 14px;
+ font-family: "Montserrat", sans-serif;
+}
+.skill-bar{
+    width: 100%;
+    height: 8px;
+    background-color: #e0e0e0;
+    /* border-radius: 3px; */
+}
+.skill-fill{
+    height: 100%;
+    background-color: rgb(8, 145, 178); /* matches your theme color */
+    /* border-radius: 3px; */
+}
+.line{
+    width: 1200px;
+    height: 2px;
+    background-color: pink;
+    margin: 0 auto;
+    margin-top: -60px;
+}
+.stats{
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    padding: 60px 0;
+    border-top: 1px solid #e0e0e0;
+    border-bottom: 1px solid #e0e0e0;
+}
+.stat{
+    text-align: center;
+}
+.icon{
+    font-size: 40px;
+    color:rgb(8, 145, 178);
+}
+.stat h3{
+    font-size: 32px;
+    font-weight: 600;
+    color: #333;
+    margin-top: 10px;
+     font-family: "Montserrat", sans-serif;
+}
+.stat p{
+    font-size: 17px;
+    color: #777;
+    font-family: "Montserrat", sans-serif;
+    margin-top: 5px;
+    font-weight: 500;
+}
+.bgservice {
+    background: rgba(19, 24, 68, 0.7) url(13.jpg);
+    width: 100%;
+    padding: 50px 0;
+    background-size: cover;
+    background-position: top right;
+    background-repeat: no-repeat;
+    background-blend-mode: darken;
+}
+
+.bgsinner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0 60px;
+    gap: 40px;
+}
+
+.leftside {
+    width: 55%;
+}
+
+.service-title {
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 45px;
+    font-weight: 700;
+    margin-bottom: 85px;
+    margin-left: 85px;
+}
+
+.servicestext {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 70px;
+}
+
+.service-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    margin-left: 60px;
+}
+
+.service-item img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.service-item p {
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 19px;
+    margin: 0;
+}
+
+.bgservice video {
+    width: 38%;
+    height: auto;
+    padding-top: 10px;
+    border-radius: 7px;
+}
+.lineservice{
+    width: 80px;
+    height: 4px;
+    margin-top: -40px;
+    margin-bottom: 50px;
+    /* margin: 340px auto; */
+    
+    margin-left: 90px;
+    background-color: #0891b2;
+}
+.price-section{
+    padding: 60px 20px;
+    text-align: center;
+        font-family: "Montserrat", sans-serif;
+   
+}
+.price-list{
+    font-size: 30px;
+    font-weight: 700;
+    color: #2d3748;
+    margin-bottom: 14px;
+}
+.price-line{
+    width: 55px;
+    height: 3px;
+    background-color: #0891b2;
+    border-collapse: collapse;
+    margin: 0 auto 70px auto;
+}
+.price-table{
+    width: 75%;
+    margin: 0 auto;
+    border-collapse: separate;
+    border-spacing: 5px 5px;
+    text-align: left;
+    border-radius: 30px;
+}
+.price-table thead tr {
+background-color: rgb(8, 145, 178);
+}
+.price-table thead th {
+    color: white;
+    padding: 15px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 4px;
+}
+.price-table thead th:first-child{
+    width: 65%;
+}
+.price-table tbody tr {
+    background-color: #f5f5f5;
+    border-bottom: 9px solid white; 
+    border-radius: 4px
+    ;/* white gap between rows */
+}
+
+.price-table tbody td {
+    padding: 14px 20px;
+    font-size: 14px;
+
+    color: #555;
+}
+
+.read-more-btn {
+    margin-top: 35px;
+}
+
+.read-more-btn button {
+    padding: 12px 28px;
+    background-color: rgb(8, 145, 178);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 1px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.read-more-btn button:hover {
+    background-color: rgb(6, 120, 148);
+}
+.dentists{
+    padding: 60px 20px;
+    text-align: center;
+        font-family: "Montserrat", sans-serif;
+}
+.dentists h2{
+     font-size: 27px;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 14px;
+}
+.dentistline{
+    width: 65px;
+    height: 3px;
+    background-color: #0891b2;
+    border-collapse: collapse;
+    margin: -45px auto 30px auto;
+}
+.dentist-list{
+   display: grid;
+      grid-template-columns: repeat(3, 300px);
+      gap: 36px;
+      justify-content: center;
+      margin-bottom: 60px;
+}
+.dentist-card{
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #e5e5e5;
+}
+.dentist-card img {
+      width: 300px;
+      height: 300px;
+      object-fit: cover;
+      object-position: top;
+      display: block;
+      background: #f0f0f0;
+}
+.dentist-detail{
+     background: #2e3f5c;
+      color: #fff;
+      text-align: center;
+      padding: 22px;
+}
+.dentist-detail h3{
+     font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 6px;
+}
+.dentist-detail p{
+     font-size: 15px;
+      color: #c5d0df;
+}
+.footer{
+    background: rgba(10, 25, 60, 0.70) url(3.webp);
+    width: 100%;
+    height: 50vh;
+    padding: 50px 0;
+    position: relative;
+    background-size: cover;
+    background-position: center left;
+    background-repeat: no-repeat;
+    
+    background-blend-mode: darken;
+   display: grid
+   }
+   .overlay{
+     position: absolute;
+  inset: 0;                    /* covers full footer */
+  background: rgba(10, 25, 60, 0.70); 
+   }
+   .footer-content{
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding: 30px 80px;
+    color: white;
+   }
+   .onerow img{
+ width: 120px; /* adjust size as needed */
+    height: auto;
+   }
+   .onerow p{
+    margin-top: 15px;
+            font-family: "Montserrat", sans-serif;
+            font-size: 13px;
+
+   }
+   .footer-links h3{
+    margin-bottom: 30px;
+    font-size: 20px;
+            font-family: "Montserrat", sans-serif;
+
+   }
+   .footer-links a{
+  margin-top: 15px;
+    text-decoration: none;
+    display: grid;
+    font-size: 13px;
+    color: white;
+            font-family: "Montserrat", sans-serif;
+
+   }
+   .opening h3{
+    margin-bottom: 30px;
+    font-size: 20px;
+            font-family: "Montserrat", sans-serif;
+
+   }
+   .opening p{
+    margin-top: 15px;
+    font-size: 12px;
+            font-family: "Montserrat", sans-serif;
+
+   }
+   .newsletter h3{
+    margin-bottom: 30px;
+    font-size: 20px;
+            font-family: "Montserrat", sans-serif;
+
+   }
+   .newsletter input{
+    height: 35px;
+    margin-top: 15px;
+    padding: 0 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    border: none;
+            font-family: "Montserrat", sans-serif;
+
+   }
+   .newsletter p{
+    margin-top: 15px;
+    font-size: 12px;
+            font-family: "Montserrat", sans-serif;
+   }
+   .newsletter button{
+    color:white;
+    width: 28px;
+    height: 35px;
+    border-radius: 4px;
+padding-left: -10px;
+    border: none;
+    background-color: #0891b2;
+            font-family: "Montserrat", sans-serif;
+
+   }
